@@ -1,0 +1,16 @@
+{
+  "name": "api-heartbeat",
+  "version": "1.0.0",
+  "description": "A minimal Node.js app that repeatedly calls an API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0",
+    "dotenv": "^16.3.1"
+  },
+  "keywords": ["api", "heartbeat", "monitoring"],
+  "author": "",
+  "license": "MIT"
+}
